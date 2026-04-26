@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Database
+marketplace.db
+marketplace.db-journal
+marketplace.db-wal
+
+# Frontend Generated Assets
+frontend/generated/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
