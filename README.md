@@ -21,7 +21,7 @@
 ## 📸 Interface Preview
 
 <div align="center">
-  <img src="docs/images/dashboard.png" width="800" alt="Agent HUB Dashboard Mockup">
+  <img src="docs/images/Dashboard.png" width="800" alt="Agent HUB Dashboard Mockup">
   <p><i>A premium, glassmorphism-inspired dashboard for managing AI workflows and payments.</i></p>
 </div>
 
