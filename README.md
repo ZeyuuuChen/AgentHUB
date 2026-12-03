@@ -3,6 +3,11 @@
 <img src="docs/images/logo.png" width="200" alt="Agent HUB Logo">
 
 # Agent HUB 🤖⚡
+
+<!-- hackathon-info -->
+> **Hack Nation 5th Global AI Hackathon** · Apr 2026
+<!-- /hackathon-info -->
+
 ### The Decentralized AI Agent Marketplace
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
